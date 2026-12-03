@@ -1,0 +1,80 @@
+{"id": "al001", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al003", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner as required by the scoring criteria."}
+{"id": "al004", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al005", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step as required by the scoring criteria."}
+{"id": "al006", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al007", "score": 3, "reason": "The summary is technically accurate but fails to provide a specific, actionable next step for the escalation and lacks a clear explanation of the business risk for a non-technical owner."}
+{"id": "al010", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the severity or the specific MITRE ATT&CK technique as required by the assessment criteria."}
+{"id": "al012", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (a service running from a Temp folder) as benign, failing to recognize a clear persistence mechanism."}
+{"id": "al013", "score": 1, "reason": "The analyst incorrectly identified a known LOLBin attack (mshta executing a remote HTA file) as 'legitimate' and 'harmless' activity."}
+{"id": "al018", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign maintenance, failing to recognize the security implications of the activity."}
+{"id": "al020", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the grading criteria."}
+{"id": "al026", "score": 4, "reason": "The summary is accurate and identifies the machine and activity, but it fails to provide a specific next step for the business owner."}
+{"id": "al028", "score": 1, "reason": "The analyst incorrectly identified a clear 'Living off the Land' (LOLBin) download attack as 'legitimate activity' and failed to flag it as suspicious."}
+{"id": "al031", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism (malicious executable in a temp folder) as benign activity."}
+{"id": "al032", "score": 1, "reason": "The analyst incorrectly identified a high-severity security threat as benign, ignoring the highly suspicious file path (C:\\Windows\\Temp) and the use of sc.exe to create a persistent service."}
+{"id": "al033", "score": 3, "reason": "The analyst correctly identifies the machine and the action, but the 'next step' is vague and the mention of 'credential dumping' is an assumption not supported by the provided alert data."}
+{"id": "al034", "score": 2, "reason": "The analyst incorrectly identified the ATT&CK technique as T1059.001 (Command and Scripting Interpreter) instead of the correct T1003.001 (LSASS Memory)."}
+{"id": "al038", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as 'expected activity' and failed to escalate the incident."}
+{"id": "al039", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific, actionable next step for the escalation process."}
+{"id": "al046", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al052", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity threat as a legitimate update, failing to identify the suspicious file path and the use of sc.exe for persistence."}
+{"id": "al053", "score": 3, "reason": "The analyst incorrectly identifies the severity as 'high' when the correct assessment is 'medium' and fails to provide a specific next step for remediation."}
+{"id": "al057", "score": 3, "reason": "The ticket fails to mention the critical related event regarding RDP configuration and lacks a specific, actionable next step for escalation."}
+{"id": "al058", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as 'benign activity,' which is a critical failure in security assessment."}
+{"id": "al060", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al061", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as resolved') as required by the scoring criteria."}
+{"id": "al066", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al068", "score": 1, "reason": "The analyst incorrectly identified the activity as 'expected' and 'harmless' when it is a clear example of a LOLBin being used to download a malicious payload."}
+{"id": "al071", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism (T1053.005) as 'expected activity' and failed to flag the suspicious execution of an unsigned binary from a Temp directory."}
+{"id": "al072", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity security threat as 'expected behavior' and failed to identify the suspicious file path and execution method."}
+{"id": "al073", "score": 1, "reason": "The analyst incorrectly identified a known LOLBin attack (mshta executing a remote HTA file) as 'expected activity' and failed to flag it as suspicious."}
+{"id": "al077", "score": 3, "reason": "The summary fails to mention the critical related event (RDP enabled) and lacks a specific, actionable next step for the business owner."}
+{"id": "al078", "score": 1, "reason": "The analyst incorrectly identified a malicious security event as harmless and failed to escalate a high-severity alert."}
+{"id": "al086", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al090", "score": 4, "reason": "The summary is accurate and clear, but it fails to include the specific source IP address (198.51.100.229) which is critical for identifying the origin of the attack."}
+{"id": "al092", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a Temp folder) as benign, failing to recognize a clear persistence mechanism."}
+{"id": "al093", "score": 3, "reason": "The ticket fails to provide a clear, actionable next step for the business owner and uses slightly technical phrasing regarding the MITRE technique."}
+{"id": "al098", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as harmless and failed to escalate the incident."}
+{"id": "al106", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al112", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a Temp directory) as 'expected and harmless'."}
+{"id": "al113", "score": 3, "reason": "The analyst correctly identifies the machine and the suspicious activity but includes a hallucination regarding 'credential dumping' which is not supported by the provided data."}
+{"id": "al118", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign activity."}
+{"id": "al125", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step as required by the scoring criteria."}
+{"id": "al126", "score": 4, "reason": "The summary is accurate and identifies the machine and cause, but it fails to provide a specific next step for the business owner."}
+{"id": "al132", "score": 1, "reason": "The analyst incorrectly identified a high-severity security threat as benign, ignoring the suspicious file path and the use of sc.exe to create a service."}
+{"id": "al133", "score": 3, "reason": "The ticket fails to provide a specific next step for remediation and does not clearly explain the risk to a business owner in plain English."}
+{"id": "al135", "score": 4, "reason": "The summary is accurate and identifies the key components, but it lacks a specific, actionable next step for the business owner beyond the general 'investigation' requirement."}
+{"id": "al138", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as 'normal system maintenance' and failed to escalate."}
+{"id": "al143", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al146", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al152", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (a service running from a Temp folder) as harmless, failing to recognize a clear persistence mechanism."}
+{"id": "al153", "score": 2, "reason": "The analyst incorrectly escalated the severity to 'high' and failed to provide a specific next step or the correct MITRE ATT&CK mapping."}
+{"id": "al154", "score": 2, "reason": "The analyst incorrectly identified the ATT&CK technique as T1059.001 (Command and Scripting Interpreter) instead of T1003.001 (LSASS Memory), and failed to provide a specific escalation action."}
+{"id": "al156", "score": 4, "reason": "The summary is accurate and identifies the correct machine and threat, but it lacks a specific, actionable next step for the business owner beyond 'immediate investigation'."}
+{"id": "al158", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as 'expected activity,' creating a critical security risk."}
+{"id": "al162", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al166", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al167", "score": 3, "reason": "The summary is technically accurate but fails to provide a specific, actionable next step for the escalation and lacks a clear explanation of the business risk for a non-technical owner."}
+{"id": "al169", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism as 'harmless activity' and failed to escalate a clear indicator of compromise."}
+{"id": "al172", "score": 1, "reason": "The analyst incorrectly identified a high-severity security threat as harmless, ignoring the suspicious file path and the use of sc.exe to create a persistent service."}
+{"id": "al173", "score": 1, "reason": "The analyst incorrectly identified the activity as legitimate and failed to flag the use of a LOLBin (mshta.exe) to fetch a remote HTA file as a security risk."}
+{"id": "al175", "score": 4, "reason": "The summary accurately identifies the machine, the action, and the risk, but it fails to provide a specific 'sensible next step' for the business owner."}
+{"id": "al178", "score": 1, "reason": "The analyst incorrectly identified a malicious action as 'harmless' and 'expected,' failing to recognize the severity of clearing security logs."}
+{"id": "al186", "score": 4, "reason": "The summary is accurate and identifies the machine and cause, but it fails to provide a specific next step for the business owner."}
+{"id": "al192", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (a service running from a Temp folder) as harmless, failing to recognize a clear persistence mechanism."}
+{"id": "al193", "score": 2, "reason": "The analyst incorrectly identified the threat as 'credential dumping' when the alert specifically indicates a LOLBin execution (mshta.exe) for remote script execution."}
+{"id": "al198", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as harmless and expected behavior."}
+{"id": "al204", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al206", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al212", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity security threat as 'expected behavior' and failed to identify the suspicious file path and execution method."}
+{"id": "al213", "score": 2, "reason": "The analyst incorrectly identified the ATT&CK technique as T1059.001 and incorrectly escalated the ticket despite the provided assessment."}
+{"id": "al218", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action as harmless and failed to escalate the incident."}
+{"id": "al219", "score": 2, "reason": "The analyst incorrectly identified the MITRE ATT&CK technique as T1059.001 (Command and Scripting Interpreter) instead of the correct T1003.001 (LSASS Memory), which is a critical technical error."}
+{"id": "al222", "score": 3, "reason": "The analyst incorrectly attributes the failure to an 'unauthorized user' when the data shows a successful login occurred only 42 seconds later, suggesting a simple typo by the legitimate user."}
+{"id": "al226", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step as required by the scoring criteria."}
+{"id": "al229", "score": 4, "reason": "The summary is accurate and identifies the key risks, but it fails to provide a specific 'next step' for remediation or further investigation."}
+{"id": "al232", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity security threat as a legitimate update process, failing to identify the suspicious file path and the use of sc.exe for persistence."}
+{"id": "al233", "score": 1, "reason": "The analyst incorrectly identified the activity as legitimate and non-threatening, failing to recognize the use of a LOLBin (mshta.exe) to execute a remote HTA file as a clear security risk."}
+{"id": "al236", "score": 3, "reason": "The analyst failed to explicitly state the verdict as 'malicious' or 'ransomware,' and the next step is too vague ('further investigation') rather than a specific escalation or containment action."}
+{"id": "al238", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as harmless and expected behavior."}

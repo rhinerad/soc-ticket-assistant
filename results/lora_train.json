@@ -1,0 +1,10 @@
+{
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "examples": 148,
+  "epochs": 3,
+  "rank": 16,
+  "lr": 0.0002,
+  "train_loss": 0.3736484918678016,
+  "runtime_s": 59.5153,
+  "ollama_model": "soc-ticket-lora"
+}

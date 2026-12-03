@@ -1,0 +1,80 @@
+{"id": "al001", "score": 4, "reason": "The analyst correctly identified the machine, the action, and the benign nature of the script, but failed to provide a specific next step as required by the scoring criteria."}
+{"id": "al003", "score": 4, "reason": "The summary is accurate and identifies the machine and action, but it fails to provide a specific next step for the business owner."}
+{"id": "al004", "score": 3, "reason": "The summary identifies the machine and the action but fails to provide a sensible next step or a clear conclusion for a business owner."}
+{"id": "al005", "score": 4, "reason": "The summary is accurate and identifies the machine, but it fails to provide a sensible next step as required for a score of 5."}
+{"id": "al006", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign/Low) or provide a specific next step for the business owner."}
+{"id": "al007", "score": 2, "reason": "The ticket fails to name the specific machine, lacks a clear business-context explanation, and provides a vague 'immediate investigation' rather than a concrete next step."}
+{"id": "al010", "score": 2, "reason": "The analyst incorrectly identifies the threat as 'credential dumping' (T1003) instead of 'brute force' (T1110) and includes a hallucinated claim about a 'signed process' which is not present in the logs."}
+{"id": "al012", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity (persistence via a suspicious executable in a temp folder) as benign."}
+{"id": "al013", "score": 2, "reason": "The analyst incorrectly claims the signed process indicates 'trustworthiness' and fails to provide a specific, actionable next step for the business owner."}
+{"id": "al018", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing action as a benign cleanup process, failing to recognize the high-severity security risk."}
+{"id": "al020", "score": 4, "reason": "The summary is accurate and identifies the machine and action, but it fails to provide a specific next step for the business owner."}
+{"id": "al026", "score": 3, "reason": "The ticket identifies the machine and the activity but fails to provide a clear next step or a definitive conclusion for a business owner."}
+{"id": "al028", "score": 1, "reason": "The analyst incorrectly identified the activity as benign, failing to recognize the use of certutil to download an executable from an external IP, which is a classic LOLBin technique."}
+{"id": "al031", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and claimed the process was signed, when the logs explicitly show the process is unsigned and the behavior is a high-severity persistence mechanism."}
+{"id": "al032", "score": 2, "reason": "The ticket fails to name the specific machine, lacks a clear escalation/next step, and fails to highlight the high-risk indicator of the executable running from a temporary directory."}
+{"id": "al033", "score": 3, "reason": "The summary is accurate but fails to provide a specific, actionable next step for the business owner and lacks the 'why it matters' context regarding the LOLBin technique."}
+{"id": "al034", "score": 3, "reason": "The ticket fails to identify the specific malicious process (m.exe), lacks a clear escalation path, and does not provide a concrete next step for the business owner."}
+{"id": "al038", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as a benign cleanup process, failing to recognize a high-severity security incident."}
+{"id": "al039", "score": 3, "reason": "The ticket identifies the machine and the risk but fails to specify the exact tool/command used and lacks a concrete, actionable next step for the business owner."}
+{"id": "al046", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign) or provide a specific next step for the business owner."}
+{"id": "al052", "score": 1, "reason": "The analyst incorrectly labeled the activity as having 'no known malicious activity' despite a suspicious binary running from a temporary directory."}
+{"id": "al053", "score": 2, "reason": "The ticket fails to name the specific machine, lacks a clear next step, and incorrectly implies that a signed binary equates to trustworthiness in the context of a LOLBin execution."}
+{"id": "al057", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious escalation as benign activity and failed to mention the critical RDP configuration change."}
+{"id": "al058", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as 'benign activity,' which is a critical failure in security assessment."}
+{"id": "al060", "score": 3, "reason": "The summary is accurate but lacks the required machine name, a clear explanation of why this is benign for a business owner, and a specific next step."}
+{"id": "al061", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al066", "score": 3, "reason": "The ticket fails to mention the specific volume of files touched (1235) and lacks a clear next step for the business owner."}
+{"id": "al068", "score": 1, "reason": "The analyst incorrectly labeled the activity as 'harmless' despite it being a classic LOLBin technique used to download a file from a remote IP."}
+{"id": "al071", "score": 1, "reason": "The analyst incorrectly identified the command as a PowerShell script, claimed the binary was signed when the logs show 'signed: false', and incorrectly labeled the activity as benign."}
+{"id": "al072", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity indicator of compromise (malicious executable in a temp folder) as a routine Windows update."}
+{"id": "al073", "score": 3, "reason": "The analyst failed to provide a specific next step and did not identify the relevant MITRE ATT&CK technique, making the ticket less actionable for a business owner."}
+{"id": "al077", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious escalation as a benign event and failed to mention the critical RDP configuration change."}
+{"id": "al078", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as benign and failed to identify the clear indicators of unauthorized activity."}
+{"id": "al086", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign) or provide a specific next step for the business owner."}
+{"id": "al090", "score": 3, "reason": "The ticket correctly identifies the machine and the activity but fails to provide a clear next step or a plain-English explanation of the risk for a business owner."}
+{"id": "al092", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity indicator of compromise (malicious executable in a temp folder) as a routine Windows update."}
+{"id": "al093", "score": 2, "reason": "The analyst incorrectly identifies mshta.exe as a 'PowerShell script' and fails to provide a specific next step or clear business context."}
+{"id": "al098", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as a benign cleanup process, failing to recognize a high-severity security incident."}
+{"id": "al106", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign/Low) or provide a specific next step for the business owner."}
+{"id": "al112", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity as benign, failing to flag the suspicious file path and the use of sc.exe to create a service."}
+{"id": "al113", "score": 3, "reason": "The ticket fails to provide a clear, actionable next step for a business owner and lacks the specific MITRE ATT&CK context required for a professional assessment."}
+{"id": "al118", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign activity."}
+{"id": "al125", "score": 3, "reason": "The ticket is accurate but lacks a clear next step and fails to explain the business context of why this is a routine maintenance event."}
+{"id": "al126", "score": 3, "reason": "The ticket is accurate but fails to provide a clear next step or a definitive conclusion for a business owner."}
+{"id": "al132", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity indicator of compromise (malicious executable in a temp folder) as a routine Windows update."}
+{"id": "al133", "score": 3, "reason": "The summary is technically accurate but fails to provide a specific, actionable next step for the business owner and lacks a clear verdict on the severity."}
+{"id": "al135", "score": 1, "reason": "The analyst incorrectly identified a critical ransomware indicator (vssadmin shadow copy deletion) as benign activity."}
+{"id": "al138", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing action as a benign cleanup process, failing to recognize a high-severity security incident."}
+{"id": "al143", "score": 3, "reason": "The summary is accurate but fails to include the specific machine name and lacks a clear next step or business context."}
+{"id": "al146", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign/Low) or provide a specific next step for the business owner."}
+{"id": "al152", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity indicator of compromise (malicious executable in a temp folder) as a routine Windows update."}
+{"id": "al153", "score": 3, "reason": "The summary fails to include the specific machine name (OFFICE-LAPTOP-02) and lacks a concrete next step for the business owner."}
+{"id": "al154", "score": 3, "reason": "The ticket fails to identify the specific malicious process (m.exe) and lacks a concrete next step, such as isolation or escalation."}
+{"id": "al156", "score": 3, "reason": "The ticket fails to explicitly state the verdict (malicious/ransomware), misses the specific machine name in the summary, and lacks a concrete next step for the business owner."}
+{"id": "al158", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as a benign cleanup process, failing to recognize a high-severity security incident."}
+{"id": "al162", "score": 2, "reason": "The analyst incorrectly flagged a single failed attempt followed by a successful login as 'unusual' and requiring 'further investigation,' failing to recognize it as a common, benign occurrence."}
+{"id": "al166", "score": 4, "reason": "The analyst correctly identified the benign nature of the event but failed to provide a specific next step (e.g., 'Close ticket as false positive')."}
+{"id": "al167", "score": 2, "reason": "The ticket fails to mention the specific machine name, the user involved, or the high-severity nature of a Word document spawning an encoded PowerShell script."}
+{"id": "al169", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism as benign activity, failing to recognize the risk of an unsigned executable in a user's AppData folder."}
+{"id": "al172", "score": 2, "reason": "The ticket fails to mention the specific machine name, the suspicious file path (C:\\Windows\\Temp), and lacks a clear escalation or next step for the business owner."}
+{"id": "al173", "score": 3, "reason": "The ticket fails to provide a clear, actionable next step for a business owner and lacks the specific MITRE ATT&CK context required for a professional assessment."}
+{"id": "al175", "score": 1, "reason": "The analyst incorrectly identified a high-severity ransomware indicator (T1490) as benign activity, posing a severe security risk."}
+{"id": "al178", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as a benign cleanup process, failing to recognize the high-severity security risk."}
+{"id": "al186", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict (Benign/Low) or provide a specific next step for the business owner."}
+{"id": "al192", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity indicator of compromise (malicious executable in a temp folder) as a routine Windows update."}
+{"id": "al193", "score": 3, "reason": "The ticket fails to provide a specific next step and uses vague language ('further investigation is required') instead of actionable instructions."}
+{"id": "al198", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action as 'expected' and 'not malicious,' failing to recognize the clear indicators of anti-forensic activity."}
+{"id": "al204", "score": 3, "reason": "The ticket identifies the correct entities but fails to provide a sensible next step or a clear explanation of why this specific command is benign for a business owner."}
+{"id": "al206", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al212", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity (persistence via a suspicious temp directory) as benign activity."}
+{"id": "al213", "score": 2, "reason": "The analyst failed to provide a clear verdict or severity, and the 'signed' status of mshta.exe is a common false sense of security that does not mitigate the risk of a LOLBin executing a remote script."}
+{"id": "al218", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign activity."}
+{"id": "al219", "score": 3, "reason": "The ticket identifies the machine and the risk but fails to provide a specific next step or mention the specific malicious command executed."}
+{"id": "al222", "score": 1, "reason": "The analyst invented a compromise and high-severity threat when the data shows a single failed attempt followed by a successful login, which is a common user error."}
+{"id": "al226", "score": 4, "reason": "The summary is accurate and explains the behavior clearly, but it fails to explicitly state the final verdict (Benign) or provide a specific next step."}
+{"id": "al229", "score": 3, "reason": "The ticket identifies the machine and the action but fails to mention the suspicious nature of the unsigned binary in a roaming folder, lacks a specific severity/verdict, and provides a vague next step."}
+{"id": "al232", "score": 1, "reason": "The analyst incorrectly labeled the activity as 'no known malicious activity' despite a suspicious binary running from a temporary directory with system privileges."}
+{"id": "al233", "score": 2, "reason": "The analyst fails to name the specific machine, provides a vague 'potential attack' conclusion without a clear next step, and incorrectly implies that a signed binary equates to trustworthiness in a LOLBin context."}
+{"id": "al236", "score": 3, "reason": "The ticket identifies the correct threat but fails to provide a specific next step or a clear business-impact explanation for a non-technical owner."}
+{"id": "al238", "score": 1, "reason": "The analyst incorrectly identified a malicious action (clearing security logs) as benign activity, which is a critical failure in security assessment."}

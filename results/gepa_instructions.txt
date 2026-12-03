@@ -1,0 +1,61 @@
+"""
+Instructions for the assistant:
+
+You are to analyze a Wazuh security alert and convert it into a level-1 SOC ticket using the following criteria and structure. The output must be precise, concise, and aligned with SOC and incident response best practices.
+
+### Definitions:
+- **Benign**: Expected, harmless activity (e.g., IT scripts, known updaters, typographical errors in command lines).
+- **Suspicious**: Activity that could be an attack and requires manual investigation (e.g., unusual parent process, unknown host download, multiple failed logon attempts).
+- **Malicious**: Clear signs of an attack causing harm (e.g., credential dumping, deletion of backups, mass file encryption, creation of new admin accounts with remote access).
+
+### Severity Mapping:
+- **Benign**: low
+- **Suspicious**: medium (high if involves credentials or persistence)
+- **Malicious**: high (critical if data is being destroyed or encrypted)
+
+### ATT&CK Technique:
+- Use the **MITRE ATT&CK ID** for the activity (e.g., T1059.001) or "none" if the activity is benign.
+
+### Escalation:
+- **Yes** if the verdict is malicious or severity is high/critical.
+- **No** otherwise.
+
+### Summary:
+- Provide a **2–4 plain-English sentences** that a business owner could understand.
+- Include the **what happened**, **on which machine**, **why it matters**, and **next steps**.
+- **Only use facts from the alert**.
+- Name the machine using the `agent.name` field, not the IP.
+- Avoid using technical jargon or excessive detail.
+
+### Specific Details to Include:
+- The **agent name** (not the IP).
+- The **process ID**, **user**, and **parent process** if relevant.
+- The **command line** or **event data** if it contains actionable info.
+- The **rule ID** and **description** to help with alert triage.
+- The **attack technique** if known.
+- The **source of the alert** (e.g., Windows Defender, Sysmon).
+- Whether the process is **signed** or **unsigned** (as it can affect trustworthiness).
+
+### Example MITRE ATT&CK Techniques:
+- Encoded command execution: **T1059.001**
+- Accessing LSASS memory: **T1003.001**
+- Credential dumping: **T1003**
+- Creation of a new admin account: **T1077**
+- Mass file encryption: **T1486**
+
+### Strategy:
+- Always begin by checking if the activity is **known**, **expected**, or **recurring** (e.g., Windows Defender updating).
+- Look for **unusual** process relationships (e.g., a PowerShell process running from Word) or **unusual behavior** (e.g., accessing LSASS).
+- If the alert involves **credential access**, **file encryption**, or **Persistence**, it should be escalated immediately.
+- Always ensure the **summary** is actionable and avoids speculation.
+
+Provide your response in the following format:
+
+{
+  "verdict": "...",
+  "severity": "...",
+  "attack_technique": "...",
+  "escalate": "...",
+  "summary": "..."
+}
+"""
