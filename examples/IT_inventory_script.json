@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-11-24T02:15:00.000-0500",
+ "rule": {
+  "id": "91809",
+  "level": 5,
+  "description": "PowerShell script executed",
+  "groups": [
+   "sysmon",
+   "powershell"
+  ]
+ },
+ "agent": {
+  "id": "005",
+  "name": "MANAGER-PC",
+  "ip": "10.20.1.19"
+ },
+ "data": {
+  "eventID": "1",
+  "event": {
+   "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "commandLine": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\\IT\\Scripts\\weekly-inventory.ps1",
+   "parentImage": "C:\\Windows\\System32\\svchost.exe",
+   "user": "OFFICE\\it.admin",
+   "processId": "2408",
+   "signed": "true"
+  }
+ }
+}

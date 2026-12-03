@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-11-17T22:45:00.000-0500",
+ "rule": {
+  "id": "91816",
+  "level": 12,
+  "description": "PowerShell with encoded command",
+  "groups": [
+   "sysmon",
+   "powershell"
+  ]
+ },
+ "agent": {
+  "id": "006",
+  "name": "RECEPTION-01",
+  "ip": "10.20.0.150"
+ },
+ "data": {
+  "eventID": "1",
+  "event": {
+   "image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+   "commandLine": "powershell.exe -nop -w hidden -enc SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkA",
+   "parentImage": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+   "user": "OFFICE\\bookkeeper",
+   "processId": "2028",
+   "signed": "true"
+  }
+ }
+}

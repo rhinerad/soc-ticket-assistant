@@ -1,0 +1,80 @@
+{"id": "al001", "score": 4, "reason": "The summary is accurate and identifies the key components, but it fails to provide a sensible next step as required by the scoring criteria."}
+{"id": "al003", "score": 4, "reason": "The summary is accurate and identifies the machine and activity, but it fails to provide a specific next step for the business owner."}
+{"id": "al004", "score": 4, "reason": "The analyst correctly identified the machine, the command, and the benign nature of the activity, but the 'next step' is slightly vague as it doesn't specify a timeframe or specific behavior to monitor for."}
+{"id": "al005", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al006", "score": 3, "reason": "The analyst failed to mention the specific count of files touched and did not provide a clear next step for the business owner."}
+{"id": "al007", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity (PowerShell encoded command from Word) as benign, which is a critical failure in security assessment."}
+{"id": "al010", "score": 1, "reason": "The analyst incorrectly identified a high-severity brute force attack as 'expected' and 'not malicious,' which is a critical failure in security judgment."}
+{"id": "al012", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a temp folder) as benign activity."}
+{"id": "al013", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and a 'known updater' when it is a classic LOLBin execution of a remote HTA file, which is a high-risk indicator of compromise."}
+{"id": "al018", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign activity."}
+{"id": "al020", "score": 4, "reason": "The summary accurately identifies the activity and machine but fails to provide a specific next step for the business owner."}
+{"id": "al026", "score": 4, "reason": "The summary is accurate and explains the activity clearly, but it fails to provide a specific next step for the business owner."}
+{"id": "al028", "score": 1, "reason": "The analyst incorrectly identified a clear malicious download (LOLBin usage for file retrieval) as 'benign activity' and failed to identify the risk."}
+{"id": "al031", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious persistence mechanism as benign activity."}
+{"id": "al032", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity as benign and failed to note the suspicious file path and escalation requirement."}
+{"id": "al033", "score": 1, "reason": "The analyst incorrectly identified a known LOLBin attack technique (mshta executing a remote HTA file) as 'benign' and a 'typical update process.'"}
+{"id": "al034", "score": 1, "reason": "The analyst incorrectly identified a high-severity credential dumping attack as 'benign' and failed to identify the unsigned process 'm.exe' as a threat."}
+{"id": "al038", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as benign activity, failing to recognize a high-severity security incident."}
+{"id": "al039", "score": 1, "reason": "The analyst incorrectly identified a high-severity credential dumping attack as 'benign activity,' which is a critical failure in security assessment."}
+{"id": "al046", "score": 3, "reason": "The ticket fails to provide a clear next step or a final verdict/severity for the business owner to review."}
+{"id": "al052", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity threat as harmless, failing to identify the suspicious file path and the use of 'sc.exe' to create a service."}
+{"id": "al053", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and a 'known updater' when it is a classic LOLBin execution of a remote HTA file, which is highly suspicious."}
+{"id": "al057", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious event as benign activity, failing to recognize the critical correlation between unauthorized privilege escalation and RDP configuration changes."}
+{"id": "al058", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign activity."}
+{"id": "al060", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner as required by the scoring criteria."}
+{"id": "al061", "score": 3, "reason": "The analyst incorrectly states the process was not signed, whereas the alert data explicitly shows 'signed': 'true'."}
+{"id": "al066", "score": 2, "reason": "The analyst incorrectly states that the process was not scheduled, despite the data explicitly showing a scheduled nightly backup job, and fails to provide a clear next step or final verdict."}
+{"id": "al068", "score": 1, "reason": "The analyst incorrectly labeled the activity as 'benign' despite it being a classic LOLBin technique used to download an executable from an external IP."}
+{"id": "al071", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism (T1053.005) as benign activity, failing to recognize the suspicious execution of an unsigned binary from a temp folder."}
+{"id": "al072", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a Temp folder) as benign activity."}
+{"id": "al073", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and a 'known updater' without any evidence, ignoring the high-risk LOLBin behavior of mshta.exe fetching a remote HTA file."}
+{"id": "al077", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious event as benign activity, failing to recognize the critical risk of unauthorized privilege escalation."}
+{"id": "al078", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign activity."}
+{"id": "al086", "score": 4, "reason": "The summary is accurate and explains the situation clearly, but it fails to provide a specific next step for the ticket closure."}
+{"id": "al090", "score": 1, "reason": "The analyst incorrectly identified a high-severity brute force attack as 'benign activity' and failed to escalate a clear security threat."}
+{"id": "al092", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a temp folder) as benign activity."}
+{"id": "al093", "score": 1, "reason": "The analyst incorrectly classified a known LOLBin attack (mshta executing a remote HTA file) as benign, which is a critical failure in security judgment."}
+{"id": "al098", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing via wevtutil.exe) as benign activity."}
+{"id": "al106", "score": 3, "reason": "The analyst failed to mention the specific count of files touched and did not provide a clear next step for the business owner."}
+{"id": "al112", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity (malware persistence) as benign activity."}
+{"id": "al113", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and a 'system update' when it is a classic LOLBin execution of a remote HTA file, which is a high-risk indicator of compromise."}
+{"id": "al118", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign activity."}
+{"id": "al125", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a sensible next step as required by the scoring criteria."}
+{"id": "al126", "score": 3, "reason": "The ticket fails to provide a sensible next step and does not explicitly state the final verdict or severity for the business owner."}
+{"id": "al132", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a temp folder) as benign activity."}
+{"id": "al133", "score": 1, "reason": "The analyst incorrectly identified a known LOLBin attack (mshta executing a remote HTA file) as 'benign' and a 'typical update process,' which is a critical failure in security judgment."}
+{"id": "al135", "score": 1, "reason": "The analyst incorrectly identified a critical ransomware indicator (vssadmin shadow copy deletion) as benign activity."}
+{"id": "al138", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign activity, which is a critical failure in security assessment."}
+{"id": "al143", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a sensible next step as required by the scoring criteria."}
+{"id": "al146", "score": 4, "reason": "The summary is accurate and explains the situation clearly, but it fails to provide a specific next step for the business owner."}
+{"id": "al152", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity (persistence via a suspicious temp directory) as benign activity."}
+{"id": "al153", "score": 1, "reason": "The analyst incorrectly identified the activity as benign and a 'typical update' when the alert clearly indicates a LOLBin (mshta.exe) executing a remote HTA file, which is a high-confidence indicator of a malicious download."}
+{"id": "al154", "score": 1, "reason": "The analyst incorrectly identified a high-severity credential dumping attempt as benign activity and failed to identify the unsigned process 'm.exe' as a threat."}
+{"id": "al156", "score": 1, "reason": "The analyst incorrectly identified a clear ransomware attack as 'not malicious' despite the presence of mass file renaming, encryption extensions, and a ransom note."}
+{"id": "al158", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action as benign and invented a 'known updater' justification that is not supported by the data."}
+{"id": "al162", "score": 3, "reason": "The analyst correctly identifies the machine and the event, but the 'next step' is logically flawed as the user already successfully logged in 42 seconds later."}
+{"id": "al166", "score": 3, "reason": "The analyst failed to include the specific machine name (RECEPTION-01) and provided a contradictory statement claiming the event was 'without any... scheduled nature' despite the data explicitly stating it was a scheduled job."}
+{"id": "al167", "score": 1, "reason": "The analyst incorrectly dismissed a high-severity malicious activity (PowerShell encoded command from Word) as benign simply because the binary was signed."}
+{"id": "al169", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism as 'benign' and failed to escalate a clear indicator of compromise."}
+{"id": "al172", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious persistence mechanism as benign activity."}
+{"id": "al173", "score": 1, "reason": "The analyst incorrectly identified the activity as benign, failing to recognize that mshta.exe executing a remote HTA file is a classic LOLBin technique for malware delivery."}
+{"id": "al175", "score": 1, "reason": "The analyst incorrectly identified a high-severity ransomware indicator (vssadmin deletion) as benign activity."}
+{"id": "al178", "score": 1, "reason": "The analyst incorrectly identified a malicious log-clearing event as benign activity, failing to recognize a high-severity security incident."}
+{"id": "al186", "score": 2, "reason": "The analyst incorrectly states that no files were scheduled for a specific job, when the data explicitly shows a 'nightly backup job 01:00' was scheduled."}
+{"id": "al192", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious indicator (executable running from a Temp folder) as benign activity."}
+{"id": "al193", "score": 2, "reason": "The ticket fails to name the specific machine (RECEPTION-01) and the user (msmith), and it incorrectly characterizes the event as a 'received update' rather than a direct execution of a remote HTA file."}
+{"id": "al198", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign activity."}
+{"id": "al204", "score": 4, "reason": "The summary is accurate and explains the activity clearly, but it fails to provide a specific next step for the ticket closure."}
+{"id": "al206", "score": 4, "reason": "The summary is accurate and explains the situation clearly, but it fails to provide a specific next step for the business owner."}
+{"id": "al212", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious activity as benign, ignoring the suspicious file path and the use of 'sc.exe' to create a service."}
+{"id": "al213", "score": 1, "reason": "The analyst incorrectly identified a high-risk LOLBin execution (mshta.exe downloading a remote HTA file) as 'benign' and 'typical,' failing to recognize a clear indicator of a malicious script execution."}
+{"id": "al218", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (log clearing) as benign activity."}
+{"id": "al219", "score": 1, "reason": "The analyst incorrectly identified a high-severity credential dumping attack as 'benign' and failed to recommend escalation."}
+{"id": "al222", "score": 3, "reason": "The ticket is accurate but fails to provide a sensible next step or a clear explanation of why this specific event is benign (e.g., noting the single attempt followed by a successful login)."}
+{"id": "al226", "score": 4, "reason": "The summary is accurate and explains the activity clearly, but it fails to provide a specific next step for the business owner."}
+{"id": "al229", "score": 1, "reason": "The analyst incorrectly identified a high-severity persistence mechanism as 'benign' and 'standard,' failing to recognize the suspicious path and unsigned status."}
+{"id": "al232", "score": 1, "reason": "The analyst incorrectly identified a malicious service as benign, ignored the suspicious file path (C:\\Windows\\Temp\\), and failed to escalate a high-severity threat."}
+{"id": "al233", "score": 1, "reason": "The analyst incorrectly identified a high-risk LOLBin execution as 'benign' and 'typical' without any evidence, failing to recognize the suspicious URL and the risk of a malicious HTA file."}
+{"id": "al236", "score": 1, "reason": "The analyst incorrectly identified a clear ransomware attack (T1486) as benign activity, failing to recognize the .locked extension and the ransom note."}
+{"id": "al238", "score": 1, "reason": "The analyst incorrectly identified a high-severity malicious action (clearing security logs) as benign maintenance, which is a critical failure in security judgment."}

@@ -1,0 +1,80 @@
+{"id": "al001", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al003", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner as required by the scoring criteria."}
+{"id": "al004", "score": 4, "reason": "The summary is accurate and explains the activity clearly, but it fails to provide a specific next step for the ticket closure."}
+{"id": "al005", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al006", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as resolved') as required by the scoring criteria."}
+{"id": "al007", "score": 3, "reason": "The summary lacks the specific machine name, the severity level, and a concrete next step for the business owner."}
+{"id": "al010", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for remediation or escalation as required by the grading criteria."}
+{"id": "al012", "score": 4, "reason": "The summary accurately identifies the risk and the machine, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al013", "score": 3, "reason": "The ticket fails to provide a specific next step for remediation or containment and lacks the required technical mapping (T1218.005) or severity context."}
+{"id": "al018", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific, actionable next step for the business owner beyond a general 'immediate investigation'."}
+{"id": "al020", "score": 2, "reason": "The analyst incorrectly flags the activity as 'suspicious' and suggests further investigation is needed, failing to identify it as a standard, signed Google software update process."}
+{"id": "al026", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as resolved') as required by the scoring criteria."}
+{"id": "al028", "score": 3, "reason": "The summary identifies the core activity but fails to provide a specific next step and lacks the required verdict/severity context for a professional ticket."}
+{"id": "al031", "score": 3, "reason": "The ticket identifies the core issue but fails to provide a specific next step or a clear sense of urgency for a business owner."}
+{"id": "al032", "score": 4, "reason": "The summary accurately identifies the machine, the suspicious path, and the method, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al033", "score": 4, "reason": "The summary accurately identifies the machine, the action, and the risk, but it fails to provide a specific, actionable next step for the business owner."}
+{"id": "al034", "score": 4, "reason": "The ticket accurately identifies the threat and the machine, but it fails to provide a specific, actionable next step for the incident response team."}
+{"id": "al038", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific, actionable next step for the investigation."}
+{"id": "al039", "score": 3, "reason": "The summary identifies the machine and the action but fails to provide a specific, actionable next step for the business owner."}
+{"id": "al046", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as benign') as required by the scoring criteria."}
+{"id": "al052", "score": 3, "reason": "The summary identifies the core issue but fails to provide a specific next step or mention the high severity/escalation status required for this finding."}
+{"id": "al053", "score": 3, "reason": "The summary identifies the core issue but fails to name the specific user account, lacks a concrete next step, and does not provide a clear action for a business owner."}
+{"id": "al057", "score": 4, "reason": "The ticket accurately identifies the actors and the sequence of events, but it fails to explicitly state the required next step (escalation) as requested by the assessment."}
+{"id": "al058", "score": 4, "reason": "The ticket is accurate and explains the risk well, but it lacks a specific, actionable next step for the remediation team (e.g., 'Isolate host' or 'Verify user credentials')."}
+{"id": "al060", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' as required by the grading criteria."}
+{"id": "al061", "score": 4, "reason": "The summary is accurate and explains the context well, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al066", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al068", "score": 3, "reason": "The summary identifies the core activity but fails to include the specific machine name and lacks a concrete, actionable next step for the business owner."}
+{"id": "al071", "score": 3, "reason": "The ticket fails to mention the specific severity level, the lack of a digital signature, or provide a concrete next step for escalation."}
+{"id": "al072", "score": 3, "reason": "The ticket identifies the core issue but fails to provide a specific next step or mention the high severity/urgency required for a service running from a temp directory."}
+{"id": "al073", "score": 4, "reason": "The summary accurately identifies the machine, the action, and the risk, but it fails to provide a specific, sensible next step as required by the scoring criteria."}
+{"id": "al077", "score": 3, "reason": "The summary fails to mention the critical related event (RDP being enabled) and lacks a specific, actionable next step for the business owner."}
+{"id": "al078", "score": 4, "reason": "The summary accurately identifies the machine, user, and action, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al086", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the final verdict or the 'next step' (e.g., closing the alert) as required by the grading criteria."}
+{"id": "al090", "score": 4, "reason": "The summary is accurate and clear, but it fails to include the specific MITRE ATT&CK technique (T1110) or a concrete escalation action as required by the assessment."}
+{"id": "al092", "score": 3, "reason": "The ticket identifies the core facts but fails to provide a specific next step or mention the high-severity risk associated with a service running from a temporary directory."}
+{"id": "al093", "score": 4, "reason": "The summary accurately identifies the machine, user, and the suspicious nature of the activity, but it fails to provide a specific 'next step' as required by the scoring criteria."}
+{"id": "al098", "score": 4, "reason": "The summary accurately identifies the machine, the user, and the risk, but it fails to provide a specific 'next step' for the business owner as required by the scoring criteria."}
+{"id": "al106", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al112", "score": 3, "reason": "The ticket identifies the core issue but fails to provide a specific next step or mention the high severity/escalation status required for this finding."}
+{"id": "al113", "score": 3, "reason": "The ticket lacks a specific next step and fails to mention the specific user account involved."}
+{"id": "al118", "score": 4, "reason": "The summary is accurate and explains the risk well, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al125", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step as required by the scoring criteria."}
+{"id": "al126", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al132", "score": 4, "reason": "The summary is accurate and clear, but it fails to specify a concrete next step for remediation or containment."}
+{"id": "al133", "score": 4, "reason": "The summary is accurate and identifies the machine and risk, but it fails to provide a specific, actionable next step for the business owner."}
+{"id": "al135", "score": 4, "reason": "The summary is accurate and explains the risk well, but it fails to specify the specific user account (OFFICE\\msmith) or the suspicious parent process (svc.exe) which are critical for the investigation."}
+{"id": "al138", "score": 4, "reason": "The summary is accurate and clear, but it fails to include the specific severity level or a concrete escalation action as required by the assessment."}
+{"id": "al143", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al146", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner."}
+{"id": "al152", "score": 3, "reason": "The ticket identifies the core facts but fails to specify a concrete next step or provide a clear escalation path for the business owner."}
+{"id": "al153", "score": 3, "reason": "The summary is accurate but fails to provide a specific next step or a clear business-oriented conclusion, making it a generic observation rather than a complete ticket."}
+{"id": "al154", "score": 3, "reason": "The ticket fails to mention the critical fact that the process is unsigned and lacks a clear, actionable next step beyond a generic 'investigation'."}
+{"id": "al156", "score": 4, "reason": "The summary accurately identifies the threat and the affected asset, but it fails to provide a specific 'next step' for the business owner as required by the scoring criteria."}
+{"id": "al158", "score": 4, "reason": "The ticket is accurate and clear, but it fails to explicitly state the severity or provide a specific escalation path/actionable next step for the business owner."}
+{"id": "al162", "score": 2, "reason": "The analyst failed to note the successful login 42 seconds later, which is the most critical piece of context for determining the risk level."}
+{"id": "al166", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as resolved') as required by the scoring criteria."}
+{"id": "al167", "score": 4, "reason": "The summary is accurate and identifies the key risk factors, but it fails to provide a specific, actionable next step for the business owner."}
+{"id": "al169", "score": 3, "reason": "The summary identifies the core facts but fails to provide a specific, actionable next step for the business owner or the incident response team."}
+{"id": "al172", "score": 3, "reason": "The ticket fails to include the required severity level, the specific MITRE ATT&CK technique, and a concrete escalation action."}
+{"id": "al173", "score": 3, "reason": "The ticket fails to provide a specific next step for remediation or containment and lacks the required severity/verdict classification."}
+{"id": "al175", "score": 4, "reason": "The summary is accurate and clear, but it fails to specify the suspicious parent process (update.exe) which is a key indicator of the compromise."}
+{"id": "al178", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the severity or provide a specific actionable next step beyond a general 'immediate investigation'."}
+{"id": "al186", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al192", "score": 3, "reason": "The ticket identifies the core facts but fails to provide a specific next step or a clear sense of urgency for a business owner."}
+{"id": "al193", "score": 4, "reason": "The summary accurately identifies the machine, user, and the risk, but it fails to provide a specific, actionable next step for the business owner."}
+{"id": "al198", "score": 4, "reason": "The summary is accurate and explains the risk well, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al204", "score": 4, "reason": "The summary is accurate and explains the context well, but it fails to provide a specific next step for the business owner."}
+{"id": "al206", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific next step for the business owner or the SOC team."}
+{"id": "al212", "score": 3, "reason": "The ticket identifies the core facts but fails to provide a specific next step or mention the high-severity risk associated with a service running from a temporary directory."}
+{"id": "al213", "score": 3, "reason": "The summary identifies the machine and the action but fails to provide a specific next step or a clear conclusion on the current status of the alert."}
+{"id": "al218", "score": 4, "reason": "The summary is accurate and clear, but it fails to include the specific severity level or the formal escalation status required by the assessment."}
+{"id": "al219", "score": 4, "reason": "The summary accurately identifies the machine, user, and the risk, but it fails to provide a specific next step for remediation or containment."}
+{"id": "al222", "score": 3, "reason": "The ticket fails to provide a sensible next step and does not clearly communicate the benign nature of the event to a business owner."}
+{"id": "al226", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific 'next step' (e.g., 'Closing ticket as resolved') as required by the scoring criteria."}
+{"id": "al229", "score": 4, "reason": "The summary is accurate and clear, but it fails to provide a specific, actionable next step for the escalation."}
+{"id": "al232", "score": 4, "reason": "The summary accurately identifies the machine, the suspicious behavior, and the risk, but it fails to provide a specific next step for remediation or escalation."}
+{"id": "al233", "score": 4, "reason": "The summary accurately identifies the machine, the action, and the risk, but it fails to provide a specific, actionable next step for the business owner."}
+{"id": "al236", "score": 4, "reason": "The summary is accurate and clear, but it fails to explicitly state the required action of escalating the ticket to the next level of response."}
+{"id": "al238", "score": 4, "reason": "The summary is accurate and explains the risk well, but it fails to provide a specific 'next step' for the business owner as required by the scoring criteria."}

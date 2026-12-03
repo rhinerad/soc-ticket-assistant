@@ -1,0 +1,29 @@
+{
+ "timestamp": "2026-11-20T18:13:00.000-0500",
+ "rule": {
+  "id": "92652",
+  "level": 15,
+  "description": "High number of file access events",
+  "groups": [
+   "sysmon",
+   "file"
+  ]
+ },
+ "agent": {
+  "id": "002",
+  "name": "OFFICE-LAPTOP-02",
+  "ip": "10.20.1.118"
+ },
+ "data": {
+  "eventID": "11",
+  "event": {
+   "image": "C:\\ProgramData\\svc.exe",
+   "filesTouched": "1170",
+   "operation": "write+rename",
+   "renamedFiles": "2363",
+   "newExtension": ".enc",
+   "ransomNote": "README_RESTORE_FILES.txt",
+   "signed": "false"
+  }
+ }
+}
